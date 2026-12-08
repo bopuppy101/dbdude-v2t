@@ -60,7 +60,6 @@ regular V2T instance is running during this probe.
 
 ## Real sleep tests
 
-Follow [the implementation checklist](sleep-wake-implementation-plan.md).
 For each run, capture the source hash, V2T PID/log, `pmset -g assertions`,
 `pmset -g batt`, and macOS sleep/wake records (`pmset -g log`). Correlate the
 sleep interval with the V2T transition timestamps. A dark display or a successful
@@ -73,5 +72,4 @@ specific test reason. Record and restore any temporary test settings.
 
 Physical display connections, lid actions, spoken first-word verification,
 overnight sleep, and 24–48-hour sleep require separate real tests. These remain
-pending until evidence is collected. Current results are in
-[sleep-wake-test-results.md](sleep-wake-test-results.md).
+pending until evidence is collected.

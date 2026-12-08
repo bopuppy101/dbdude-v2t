@@ -30,5 +30,13 @@ Thumbs.db
 
 # Internal working notes / local configs — not for the public repo
 docs/codex-desktop-handoff.md
+docs/installation-experience-review.md
+docs/sleep-wake-review-findings.md
+macos/docs/sleep-wake-implementation-plan.md
+macos/docs/sleep-wake-test-results.md
+macos/docs/*-observation.jsonl
 config.toml
 .codex/
+
+# Per-computer custom mappings and their aggregate: personal, not for the public repo
+aggregate-custom-mappings/
